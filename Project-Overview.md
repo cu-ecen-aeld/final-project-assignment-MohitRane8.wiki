@@ -23,7 +23,8 @@ Use of actuators:
 * Buzzer: To indicate non-functional Lux sensor
 
 We will be using multi-tasking on both the development boards to carry out various tasks as seen in the block diagram above. We also plan on using message queues and shared memory (not yet been decided as final method of IPC) for inter-process communication between different tasks. We plan on using socket programming to establish communication between the BBG and a remote PC. We plan on sending the sensor status to remote PC using socket programming. We plan on storing last 10 LED intensity values in the device file. The remote PC can fetch the last 10 values stored in the device file by sending the IOCTL command using socket programming.
-(More details will be added as the project shapes up during the Sprint 1)
+
+**(More details will be added as the project shapes up during the Sprint 1)**
  
 # Target Build System
 Buildroot would be setup on BeagleBone Green.
