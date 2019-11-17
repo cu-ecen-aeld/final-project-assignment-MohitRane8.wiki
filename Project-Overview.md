@@ -79,4 +79,4 @@ It is also planned that the codes developed by a group member would be tested by
 More details will be added in this section during Sprint 1.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Link to schedule](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/wiki/Final-Project-Schedule-Page).
