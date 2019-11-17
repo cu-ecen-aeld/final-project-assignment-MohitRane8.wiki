@@ -49,6 +49,7 @@ None as of yet.
 # Previous Assignment Content
 * The aesdsocket application developed in the previous assignments will be referred to make a similar socket application which can handle client requests. This application will also be interacting with the device file.
 * The aesdchar device driver developed in the previous assignments will also be referred to develop a similar character driver with ioctl command support.
+   * _GradingComment: Please detail how this driver will be used, it's not clear to me from the overview above or block diagram_
 
 # New Content
 ## Content not yet discussed in course:
