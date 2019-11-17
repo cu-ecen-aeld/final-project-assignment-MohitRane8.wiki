@@ -8,4 +8,4 @@
 | Sprint 2     | :x:       | Amogh              | [Message queue implementation on Tiva](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/5) |
 
 
-This schedule will be updated periodically as the project proceeds.
+**This schedule will be updated periodically as the project proceeds.**
