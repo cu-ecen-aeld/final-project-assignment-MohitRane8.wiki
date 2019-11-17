@@ -44,7 +44,7 @@ Along with these, the following sensors will also be used for the project:
 The above mentioned sensors will be borrowed from the department if available, else will be bought.
 
 # Open Source Projects Used
-UART setup for logging (printing) that was already implemented for the previous course "Real-Time Embedded Systems" will be used as is on the side of Tiva (FreeRTOS). And the same will be referred to develop the UART communication between 2 boards on Tiva side.
+None as of yet.
 
 # Previous Assignment Content
 * The aesdsocket application developed in the previous assignments will be referred to make a similar socket application which can handle client requests. This application will also be interacting with the device file.
