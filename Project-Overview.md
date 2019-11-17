@@ -65,6 +65,8 @@ Also, we plan to establish the IPC between processes rather than threads on the 
 * Another repository (owned by Mohit Rane) will be created to hold the implementation scripts for BBG.
 * The final project repository (owned by Amogh Shrikhande) will contain scripts for Tiva (FreeRTOS).
 
+_Grading Comment: Please include links to each, and let me know if you need me to create any of them._
+
 # Group Overview
 ## Team project members:
 
