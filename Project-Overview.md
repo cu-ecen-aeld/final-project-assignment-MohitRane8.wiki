@@ -1,12 +1,12 @@
 # Smart Street Light Overview
-Our project, Smart street light system, aims at building autonomous street lights which will help the vehicles navigate their way out in the dark at night. These lights will dim and eventually turn off as the sun rises in the morning and will slowly turn on as the sun sets in the evening. We can also control the intensity of the street light manually in case the autonomous system, driving the street light, fails. Additionally, the system will have a low power implementation and the street light will gradually turn off in the night if there is no vehicle/person nearby. If there is any motion detected near the street light the lights will turn on indicating a presence of a vehicle or a person and will turn off after the vehicle/person departs, thus saving energy.
+Our project, Smart street light system, aims at building autonomous street lights which will help the vehicles navigate their way out in the dark at night. These lights will dim and eventually turn off as the sun rises in the morning and will slowly turn on as the sun sets in the evening. We can also control the intensity of the street light manually in case the autonomous system, driving the street light, fails. Additionally, the system will have a low power implementation and the street light will gradually turn off in the night if there is no vehicle/person nearby. If there is any motion detected near the street light the lights will turn on indicating the presence of a vehicle or a person and will turn off after the vehicle/person departs, thus saving energy.
 
 # Motivation
-The course ECEN 5013 - AESD started off with shell scripting and gradually about socket communication, linked list, daemons, signals and finally character drivers. Having learnt these important concepts, our motivation is to learn other important concepts like inter-process communication, inter board communication and FreeRTOS.
+The course ECEN 5013 - AESD started off with shell scripting and gradually about socket communication, linked list, daemons, signals and finally character drivers. Having learned these important concepts, our motivation is to learn other important concepts like inter-process communication, inter-board communication, and FreeRTOS.
 
 The basic idea of doing an inter-board communication between 2 boards (where control mechanism lies on one board and sensor data acquisition and actuation on other board) has been taken from previous semester AESD Project 2 to come up with an application where it can be implemented.
 
-Other than this idea, all the details given in Project Implementation section are our own.
+Other than this idea, all the details given in the Project Implementation section are our own.
 
 # Project Implementation
 ![image](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/blob/master/Initial%20Block%20Diagram.png)
@@ -34,11 +34,11 @@ Two hardware platforms would be used for this project:
 * 1 BeagleBone Green running Linux
 * 1 Tiva C-Series LaunchPad running FreeRTOS
 
-The above mentioned boards will be borrowed from the department for the project.
+The above-mentioned boards will be borrowed from the department for the project.
 
 Along with these, the following sensors will also be used for the project:
 * Capacitive Touch Sensor
-* PIR Sensor
+* Ultrasonic Sensor
 * Lux Sensor
 
 The above mentioned sensors will be borrowed from the department if available, else will be bought.
