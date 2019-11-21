@@ -2,6 +2,8 @@
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Mohit and Amogh              | [Create Project Wiki page](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/1) |
+| Sprint 1     | :heavy_check_mark:  | Mohit              | [Capacitive Touch Sensor Test](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/2) |
+| Sprint 1     | :heavy_check_mark:       | Amogh              | [Ultrasonic Sensor Test](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/6) |
 | Sprint 1     | :heavy_plus_sign:  | Mohit              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/2) |
 | Sprint 1     | :heavy_plus_sign:       | Amogh              | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/1) |
 | Sprint 2     | :x:                | Mohit              | [Shared memory implementation on BBG](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/4) |
