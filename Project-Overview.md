@@ -10,8 +10,8 @@ Other than this idea, all the details given in the Project Implementation sectio
 
 # Project Implementation
 ![image](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/blob/master/Initial%20Block%20Diagram.png)
-As seen in the block diagram, we are going to make use of two development boards, the first being the Beagle Bone Green running Linux and the second being Tiva board running FreeRTOS. All of our sensors used in the project, i.e. the capacitive touch sensor, Lux senor and ultrasonic sensor and all the actuators like 2 LEDs and a buzzer will
-be interfaced with the BBG development board whereas all the processing and decision making pertaining to the sensors and actuators will be carried out on the Tiva board.
+As seen in the block diagram, we are going to make use of two development boards, the first being the BeagleBone Black running Linux and the second being Tiva board running FreeRTOS. All of our sensors used in the project, i.e. the capacitive touch sensor, Lux senor and ultrasonic sensor and all the actuators like 2 LEDs and a buzzer will
+be interfaced with the BBB development board whereas all the processing and decision making pertaining to the sensors and actuators will be carried out on the Tiva board.
 
 Use of sensors:
 * Capacitive touch sensor: This sensor will be used to manually control the intensity of the street lights in case the autonomous street light system fails.
@@ -22,16 +22,16 @@ Use of actuators:
 * LED: Indicating the street light
 * Buzzer: To indicate non-functional Lux sensor
 
-We will be using multi-tasking on both the development boards to carry out various tasks as seen in the block diagram above. We also plan on using message queues and shared memory (not yet been decided as final method of IPC) for inter-process communication between different tasks. We plan on using socket programming to establish communication between the BBG and a remote PC. We plan on sending the sensor status to remote PC using socket programming. We plan on storing last 10 LED intensity values in the device file. The remote PC can fetch the last 10 values stored in the device file by sending the IOCTL command using socket programming.
+We will be using multi-tasking on both the development boards to carry out various tasks as seen in the block diagram above. We also plan on using message queues and shared memory (not yet been decided as final method of IPC) for inter-process communication between different tasks. We plan on using socket programming to establish communication between the BBB and a remote PC. We plan on sending the sensor status to remote PC using socket programming. We plan on storing last 10 LED intensity values in the device file. The remote PC can fetch the last 10 values stored in the device file by sending the IOCTL command using socket programming.
 
-**(More details will be added as the project shapes up during the Sprint 1)**
+**(More details will be added as the project shapes up during the Sprint 2)**
  
 # Target Build System
-Buildroot would be setup on BeagleBone Green.
+Buildroot would be setup on BeagleBone Black.
 
 # Hardware Platform
 Two hardware platforms would be used for this project:
-* 1 BeagleBone Green running Linux
+* 1 BeagleBone Black running Linux
 * 1 Tiva C-Series LaunchPad running FreeRTOS
 
 The above-mentioned boards will be borrowed from the department for the project.
@@ -41,31 +41,36 @@ Along with these, the following sensors will also be used for the project:
 * Ultrasonic Sensor
 * Lux Sensor
 
-The above mentioned sensors will be borrowed from the department if available, else will be bought.
-
 # Open Source Projects Used
 None as of yet.
 
 # Previous Assignment Content
 * The aesdsocket application developed in the previous assignments will be referred to make a similar socket application which can handle client requests. This application will also be interacting with the device file.
 * The aesdchar device driver developed in the previous assignments will also be referred to develop a similar character driver with ioctl command support.
-   * _GradingComment: Please detail how this driver will be used, it's not clear to me from the overview above or block diagram_
+
+Usage of device file: Sensor/Actuator values will be stored in the device file along with timestamps. An admin using Remote PC can request last 10 values of any particular sensor/actuator. This request will be communicated using socket and will be processed on BBB. This request will be sent as an appropriate IOCTL command to the device file which will be handled by the developed device driver. The retrieved values/strings will be returned to the Remote PC admin. This will let the admin know, for example, the last time intensity of light changed with timestamp.
+
+Proposed format of string:
+[timestamp] [sensor/actuator] [value]
+
+Example string:
+"[Tue Feb 30 14:22:05] [LUX] [35]"
 
 # New Content
 ## Content not yet discussed in course:
 * Inter-process Communication:
-IPC such as message queue will be implemented on Tiva board. And shared memory is planned to be used on BBG.
-Also, we plan to establish the IPC between processes rather than threads on the side of BBG.
+IPC such as message queue will be implemented on Tiva board. And shared memory is planned to be used on BBB.
+Also, we plan to establish the IPC between processes rather than threads on the side of BBB.
 * Inter-board UART Communication
 * I2C Sensor interfacing
 * FreeRTOS (task creation, message queue)
 
 # Source Code Organization
-* This repository (owned by Mohit Rane) will contain the buildroot implementation for BBG.
-* Another repository (owned by Mohit Rane) will be created to hold the implementation scripts for BBG.
-* The final project repository (owned by Amogh Shrikhande) will contain scripts for Tiva (FreeRTOS).
+* This repository (owned by Mohit Rane) holds the [implementation scripts for BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8).
 
-_Grading Comment: Please include links to each, and let me know if you need me to create any of them._
+* Another repository (owned by Mohit Rane) contains the [buildroot implementation for BBB](https://github.com/MohitRane8/ECEN-5013-AESD-final-project-buildroot).
+
+* The final project repository (owned by Amogh Shrikhande) will contain [scripts for Tiva (FreeRTOS)](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande).
 
 # Group Overview
 ## Team project members:
@@ -74,13 +79,13 @@ _Grading Comment: Please include links to each, and let me know if you need me t
 * Amogh Shrikhande
 
 ## Work Distribution
-For now, it is planned that the FreeRTOS setup on Tiva along with Code Composer Studio IDE will be done by Amogh Shrikhande for Sprint 1. He will also be responsible for the setup of message queue (IPC) on Tiva.
+Most of the FreeRTOS development will be done by Amogh Shrikhande.
+Since a big part of the project lies on BBB, its development will be done by both team members.
+Device driver development will be specifically done by Mohit Rane.
 
-Buildroot setup for BBG will be handled by Mohit Rane for Sprint 1. He will be responsible for setting up shared memory (or other form of IPC which will be finalized later) on BBG.
+Work assignment may change in future.
 
-It is also planned that the codes developed by a group member would be tested by the other group member.
-
-More details will be added in this section during Sprint 1.
+It is planned that the codes developed by a group member would be tested by the other group member.
 
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/wiki/Final-Project-Schedule-Page).
