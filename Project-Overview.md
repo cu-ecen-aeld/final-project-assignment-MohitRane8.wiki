@@ -66,9 +66,9 @@ Also, we plan to establish the IPC between processes rather than threads on the 
 * FreeRTOS (task creation, message queue)
 
 # Source Code Organization
-* This repository (owned by Mohit Rane) holds the [implementation scripts for BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8).
+* This repository (owned by Mohit Rane) holds the [buildroot implementation for BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8).
 
-* Another repository (owned by Mohit Rane) contains the [buildroot implementation for BBB](https://github.com/MohitRane8/ECEN-5013-AESD-final-project-buildroot).
+* Another repository contains the [implementation scripts for BBB](https://github.com/cu-ecen-5013/Mohit-Amogh-Final-ProjectSource).
 
 * The final project repository (owned by Amogh Shrikhande) will contain [scripts for Tiva (FreeRTOS)](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande).
 
