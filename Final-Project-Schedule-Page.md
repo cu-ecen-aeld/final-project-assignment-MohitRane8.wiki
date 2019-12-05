@@ -10,7 +10,7 @@
 | Sprint 2 | :heavy_plus_sign:  | Amogh | [Follow-On: FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/2) |
 | Sprint 2 | :heavy_plus_sign:  | Amogh | [Interface Ultrasonic Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/9) |
 | Sprint 2 | :x:                | Mohit | [Interface Capacitive Touch Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/10) |
-| Sprint 2 | :x:                | Mohit | [Interface I2C Lux Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/11) |
+| Sprint 2 | :heavy_check_mark: | Mohit | [Interface I2C Lux Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/11) |
 | Sprint 2 | :x:                | Amogh | [Interface Actuators on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/12) |
 | Sprint 2 | :x:                | Mohit | [UART Setup on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/13) |
 | Sprint 2 | :x:                | Amogh | [UART Setup on Tiva](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/3) |
