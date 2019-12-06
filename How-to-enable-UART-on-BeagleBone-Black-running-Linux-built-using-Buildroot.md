@@ -39,4 +39,4 @@ ttyO1, ttyO4 and ttyO5 will now be visible in /dev/.
 1. https://groups.google.com/forum/#!topic/linux.kernel/kwYvQJjJWpg
 2. http://wind.cs.purdue.edu/doc/beaglebone_ubuntu.html
 3. [TI Device Tree Overview](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/blob/master/wiki_images/7635.Device%20Tree%20Overview.pdf)
-4. 
+4. http://aut.elektro.dtu.dk/staff/sh/rsewiki/BBB_guide_101v3.pdf
