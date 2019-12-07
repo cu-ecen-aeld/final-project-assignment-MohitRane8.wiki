@@ -10,7 +10,6 @@ Other than this idea, all the details given in the Project Implementation sectio
 
 # Project Implementation
 ![image](https://github.com/cu-ecen-5013/Mohit-Amogh-Final-ProjectSource/blob/master/Project%20Block%20Diagram.jpg)
-![image](https://github.com/cu-ecen-5013/Mohit-Amogh-Final-ProjectSource/blob/master/Project%20Block%20Diagram.jpg)
 As seen in the block diagram, we are going to make use of two development boards, the first being the BeagleBone Black running Linux and the second being Tiva board running FreeRTOS. All of our sensors used in the project, i.e. the capacitive touch sensor, Lux senor and ultrasonic sensor and all the actuators like 2 LEDs and a buzzer will
 be interfaced with the BBB development board whereas all the processing and decision making pertaining to the sensors and actuators will be carried out on the Tiva board.
 
