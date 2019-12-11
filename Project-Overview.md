@@ -84,8 +84,8 @@ Also, we plan to establish the IPC between processes rather than threads on the 
 * Amogh Shrikhande
 
 ## Work Distribution
-Most of the FreeRTOS development will be done by Amogh Shrikhande.
-Most of the BeagleBone Black development will be done by Mohit Rane.
+The FreeRTOS development was done by Amogh Shrikhande.
+The BeagleBone Black development was done by Mohit Rane.
 
 It is planned that the codes developed by a group member would be tested by the other group member.
 
