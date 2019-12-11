@@ -46,9 +46,11 @@ None as of yet.
 
 # Previous Assignment Content
 * The aesdsocket application developed in the previous assignments will be referred to make a similar socket application which can handle client requests. This application will also be interacting with the device file.
-* The aesdchar device driver developed in the previous assignments will also be referred to develop a similar character driver with ioctl command support.
+* The aesdchar device driver developed in the previous assignments will also be referred to develop a similar character driver with ioctl command support. (This part will not be developed due to time shortage.)
 
 Usage of device file: Sensor/Actuator values will be stored in the device file along with timestamps. An admin using Remote PC can request last 10 values of any particular sensor/actuator. This request will be communicated using socket and will be processed on BBB. This request will be sent as an appropriate IOCTL command to the device file which will be handled by the developed device driver. The retrieved values/strings will be returned to the Remote PC admin. This will let the admin know, for example, the last time intensity of light changed with timestamp.
+
+**Update: Due to time shortage, character device and socket implementation will not be done. The values received from sensors will be logged into the log file using syslog.**
 
 Proposed format of string:
 [timestamp] [sensor/actuator] [value]
@@ -80,10 +82,7 @@ Also, we plan to establish the IPC between processes rather than threads on the 
 
 ## Work Distribution
 Most of the FreeRTOS development will be done by Amogh Shrikhande.
-Since a big part of the project lies on BBB, its development will be done by both team members.
-Device driver development will be specifically done by Mohit Rane.
-
-Work assignment may change in future.
+Most of the BeagleBone Black development will be done by Mohit Rane.
 
 It is planned that the codes developed by a group member would be tested by the other group member.
 
