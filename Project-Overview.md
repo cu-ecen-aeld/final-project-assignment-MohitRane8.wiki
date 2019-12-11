@@ -64,11 +64,12 @@ Example string:
 # New Content
 ## Content not yet discussed in course:
 * Inter-process Communication:
-IPC such as message queue will be implemented on Tiva board. And shared memory is planned to be used on BBB.
+IPC such as message queue will be implemented on Tiva board. And shared memory is used on BBB.
 Also, we plan to establish the IPC between processes rather than threads on the side of BBB.
 * Inter-board UART Communication
 * I2C Sensor interfacing
-* FreeRTOS (task creation, message queue)
+* FreeRTOS (task creation, message queue, interrupts)
+* 
 
 # Source Code Organization
 * This repository (owned by Mohit Rane) holds the [buildroot implementation for BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8).
@@ -85,9 +86,10 @@ Also, we plan to establish the IPC between processes rather than threads on the 
 
 ## Work Distribution
 The FreeRTOS development was done by Amogh Shrikhande.
+
 The BeagleBone Black development was done by Mohit Rane.
 
-It is planned that the codes developed by a group member would be tested by the other group member.
+The code developed by one group member was tested by another group member.
 
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/wiki/Final-Project-Schedule-Page).
