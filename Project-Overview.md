@@ -22,7 +22,10 @@ Use of actuators:
 * LED: Indicating the street light
 * Buzzer: To indicate non-functional Lux sensor
 
-We will be using multi-tasking on both the development boards to carry out various tasks as seen in the block diagram above. We also plan on using message queues and shared memory (not yet been decided as final method of IPC) for inter-process communication between different tasks. We plan on using socket programming to establish communication between the BBB and a remote PC. We plan on sending the sensor status to remote PC using socket programming. We plan on storing last 10 LED intensity values in the device file. The remote PC can fetch the last 10 values stored in the device file by sending the IOCTL command using socket programming.
+We will be using multi-tasking on both the development boards to carry out various tasks as seen in the block diagram above. We are also using shared memory for inter-process communication between different tasks. 
+
+(Update: the following portion of the project will not be developed because of time constraints.)
+We plan on using socket programming to establish communication between the BBB and a remote PC. We plan on sending the sensor status to remote PC using socket programming. We plan on storing last 10 LED intensity values in the device file. The remote PC can fetch the last 10 values stored in the device file by sending the IOCTL command using socket programming.
 
 **(More details will be added as the project shapes up)**
  
