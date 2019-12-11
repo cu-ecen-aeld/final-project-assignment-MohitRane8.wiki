@@ -19,9 +19,9 @@
 | Sprint 2 | :heavy_check_mark: | Amogh | [Implement Message Queues on FreeRTOS](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/4) |
 | Sprint 2 | :heavy_check_mark: | Amogh | [UART communication between BBB and Tiva](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/15) |
 | Sprint 3 | :heavy_plus_sign:  | Mohit | [Documentation for enabling UART on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/17) |
-| Sprint 3 | :heavy_plus_sign:  | Amogh | [Follow-On: Interface Actuators on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/19) |
-| Sprint 3 | :heavy_plus_sign:  | Amogh | [Follow-On: Interface Ultrasonic Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/20) |
-| Sprint 3 | :heavy_plus_sign:  | Mohit | [Implement shared memory on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/21) |
-| Sprint 3 | :x:                | Amogh | [Develop communication and message Framework on TIVA](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/7) |
+| Sprint 3 | :heavy_check_mark: | Amogh | [Follow-On: Interface Actuators on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/19) |
+| Sprint 3 | :heavy_check_mark: | Amogh | [Follow-On: Interface Ultrasonic Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/20) |
+| Sprint 3 | :heavy_check_mark: | Mohit | [Implement shared memory on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/21) |
+| Sprint 3 | :heavy_check_mark: | Amogh | [Develop communication and message Framework on TIVA](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/7) |
 
 **This schedule will be updated periodically as the project proceeds.**
