@@ -48,12 +48,12 @@ Along with these, the following sensors will also be used for the project:
 None as of yet.
 
 # Previous Assignment Content
+**Update: Due to time shortage, character device and socket implementation will not be done. The values received from sensors will only be logged into syslog.**
+
 * The aesdsocket application developed in the previous assignments will be referred to make a similar socket application which can handle client requests. This application will also be interacting with the device file.
 * The aesdchar device driver developed in the previous assignments will also be referred to develop a similar character driver with ioctl command support. (This part will not be developed due to time shortage.)
 
 Usage of device file: Sensor/Actuator values will be stored in the device file along with timestamps. An admin using Remote PC can request last 10 values of any particular sensor/actuator. This request will be communicated using socket and will be processed on BBB. This request will be sent as an appropriate IOCTL command to the device file which will be handled by the developed device driver. The retrieved values/strings will be returned to the Remote PC admin. This will let the admin know, for example, the last time intensity of light changed with timestamp.
-
-**Update: Due to time shortage, character device and socket implementation will not be done. The values received from sensors will be logged into the log file using syslog.**
 
 Proposed format of string:
 [timestamp] [sensor/actuator] [value]
