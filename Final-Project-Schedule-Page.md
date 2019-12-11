@@ -23,5 +23,6 @@
 | Sprint 3 | :heavy_check_mark: | Amogh | [Follow-On: Interface Ultrasonic Sensor with BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/20) |
 | Sprint 3 | :heavy_check_mark: | Mohit | [Implement shared memory on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/21) |
 | Sprint 3 | :heavy_check_mark: | Amogh | [Develop communication and message Framework on TIVA](https://github.com/cu-ecen-5013/final-project-assignment-AmoghShrikhande/issues/7) |
+| Sprint 3 | :heavy_check_mark: | Mohit | [Develop communication and message Framework on BBB](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/issues/22) |
 
 **This schedule will be updated periodically as the project proceeds.**
