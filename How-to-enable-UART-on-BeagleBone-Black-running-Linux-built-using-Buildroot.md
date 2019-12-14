@@ -1,3 +1,5 @@
+**(This content was last tested on Buildroot release 2019.05)**
+
 Following are the steps to enable UART 1, 4 and 5 on BeagleBone Black running bare Linux built using Buildroot.
 
 Similar steps should work for enabling I2C and SPI (it has not been tested).
