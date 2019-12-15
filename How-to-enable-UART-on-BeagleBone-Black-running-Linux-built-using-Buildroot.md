@@ -82,6 +82,6 @@ ttyO1, ttyO4 and ttyO5 will now be visible in /dev/.
 ### **Other References:**
 
 * [Pin Mux settings on Beaglebone](http://wind.cs.purdue.edu/doc/beaglebone_ubuntu.html)
-* [TI Device Tree Overview](https://github.com/cu-ecen-5013/final-project-assignment-MohitRane8/blob/master/wiki_images/7635.Device%20Tree%20Overview.pdf)
+* [TI Device Tree Overview](http://www.deyisupport.com/cfs-file.ashx/__key/communityserver-discussions-components-files/25/7635.Device-Tree-Overview.pdf)
 * [Changing hardware parameters on BeagleBone Black](http://aut.elektro.dtu.dk/staff/sh/rsewiki/BBB_guide_101v3.pdf)
 * [Buildroot Manual](https://buildroot.org/downloads/manual/manual.html)
