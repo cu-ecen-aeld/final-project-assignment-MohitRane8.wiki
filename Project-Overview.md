@@ -13,6 +13,9 @@ Other than this idea, all the details given in the Project Implementation sectio
 As seen in the block diagram, we are going to make use of two development boards, the first being the BeagleBone Black running Linux and the second being Tiva board running FreeRTOS. All of our sensors (except ultrasonic sensor) used in the project, i.e. the capacitive touch sensor, Lux senor and all the actuators like 2 LEDs and a buzzer will
 be interfaced with the BBB development board  whereas all the processing and decision making pertaining to the sensors and actuators will be carried out on the Tiva board. Ultrasonic sensor will be interfaced with Tiva board.
 
+The following is the detailed block diagram of BeagleBone Black:
+![image](https://github.com/cu-ecen-5013/Mohit-Amogh-Final-ProjectSource/blob/master/BBB-block-diagram.png)
+
 Use of sensors:
 * Capacitive touch sensor: This sensor will be used to manually control the intensity of the street lights. The main use case of the capacitive sensor is, it can be used when the LUX sensor goes out of order for some reason. 
 * Lux sensor: This sensor will be used to control the intensity of the street light, based on the environment light intensity.
